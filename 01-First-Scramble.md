@@ -1,9 +1,15 @@
 `//server always chooses rock`
+
 `<div id="results"></div>`
+
 `result = "tie";`
+
 `<br/>`
+
 `<script>`
+
 `<a href="#" onclick="playRoshambo('paper')">paper</a>`
+
 `</body>`
 
 `Which one will it be?<br/>`
