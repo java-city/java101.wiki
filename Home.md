@@ -2,7 +2,7 @@ Welcome to the java101 wiki!
 
 I'm your instructor, Cameron McKenzie. My email is mail@cameronmckenzie.com
 
-####Virtual Machines
+#####Virtual Machines
 
 Using a current HTML 5 browser (Edge, IE11, Chrome, Firefox, Safari), access the remote lab computers by going to http://labs.protechtraining.com.
  
@@ -10,7 +10,7 @@ Computers will be assigned during class, if you haven't been already assigned on
 
 PTACCESS2xx  || Pa$$w0rd  ||  COMPUTER2xx  ||  Administrator  ||  Pa$$w0rd
 
-##Resources
+#####Resources
 
 The student guide can be found here:
 
@@ -20,7 +20,7 @@ The setup instructions can be found here:
 
 https://www.dropbox.com/s/w19j7agjcf1zze9/SETUP_Java101.docx?dl=0
 
-#Downloads
+#####Downloads
 
 If you need to download the JDK, it's here:
 
