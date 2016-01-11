@@ -8,8 +8,8 @@
 ########### Roshambo Part I ########### 
 
 Refactor the main method to use three variables: client_gesture, server_gesture and result.
-Do a single print statement towards the end of the code that prints out the result
-If the client quits, be polite and wish them a good day.
+Do a single print statement towards the end of the code that prints out the result.
+If the client quits by entering the letter 'q', be polite and wish them a good day.
 
 ########### Roshambo Part II ###########
 
