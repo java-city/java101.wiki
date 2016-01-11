@@ -2,7 +2,7 @@ Welcome to the java101 wiki!
 
 I'm your instructor, Cameron McKenzie. My email is mail@cameronmckenzie.com
 
-##Virtual Machines
+####Virtual Machines
 
 Using a current HTML 5 browser (Edge, IE11, Chrome, Firefox, Safari), access the remote lab computers by going to http://labs.protechtraining.com.
  
