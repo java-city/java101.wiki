@@ -1,4 +1,4 @@
-### The following code is the result of successfully reorganizing the code scramble
+The following code is the result of successfully reorganizing the code scramble
 
 ########### Start  ###########
 
