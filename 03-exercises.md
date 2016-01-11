@@ -7,8 +7,8 @@ The following code is the result of successfully reorganizing the code scramble
 
 ########### Roshambo Part I ########### 
 
-Refactor the main method to use three variables: client_gesture, server_gesture and result.
-Do a single print statement towards the end of the code that prints out the result.
+Refactor the main method to use three variables: clientGesture, serverGesture and result.
+Do System.out.print statements towards the end of the code that logs the value of each variable.
 If the client quits by entering the letter 'q', be polite and wish them a good day.
 
 ########### Roshambo Part II ###########
