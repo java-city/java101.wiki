@@ -22,8 +22,6 @@
 
 	`public static void playWithNames() {`
 
-		
-
 `//		int x = "10";`
 
 `//		int y = "20";`
