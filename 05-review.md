@@ -21,30 +21,33 @@ public class Lego {
 	 */
 	public static void playWithNames() {
 		
-//		int x = "10";
-//		int y = "20";
-//		System.out.print(x+y);
-//		
-//		boolean black_flag = true;
-//		boolean white flag = false;
-//		System.out.println(black_flag=white flag);
-//		
-//		double trouble = 10.1;
-//		short circuit = 10;
-//		sum = trouble + circuit;
-//		
-//		int x = 100;
-//		long johns = x;
-//		System.out.println(johns + x);
-//		
-//		long shot = 1;
-//		short bet = (short)shot;
-//		System.out.println(shot + bet);
-//		
-//		int arrest = 100;
-//		byte code = arrest;
-//		long catch = (long)arrest;
-//		System.out.println(arrest + code);
+/*		
+ * 		int x = "10";
+		int y = "20";
+		System.out.print(x+y);
+		
+		boolean black_flag = true;
+		boolean white flag = false;
+		System.out.println(black_flag=white flag);
+		
+		double trouble = 10.1;
+		short circuit = 10;
+		sum = trouble + circuit;
+		
+		int x = 100;
+		long johns = x;
+		System.out.println(johns + x);
+		
+		long shot = 1;
+		short bet = (short)shot;
+		System.out.println(shot + bet);
+		
+		int arrest = 100;
+		byte code = arrest;
+		long catch = (long)arrest;
+		System.out.println(arrest + code);
+		
+		*/
 		
 	}
 	
@@ -116,13 +119,15 @@ public class Lego {
 	 * Fix any programming errors while you're at it.
 	 */
 	public static void playWithWrappers() {
-//		String ten = "10";
-//		Integer i = new Integer(ten);
-//		int i = i.intValue();
-//		
-//		long l = ten;
-//		double up = ten;
-//		System.out.println("i + l + up");
+		/*
+		String ten = "10";
+		Integer i = new Integer(ten);
+		int i = i.intValue();
+		
+		long l = ten;
+		double up = ten;
+		System.out.println("i + l + up");
+		*/
 	}
 }
 `
