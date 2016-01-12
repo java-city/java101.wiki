@@ -1,8 +1,10 @@
+``
 `public class Lego {`
-
+``
 `/*`
-
-	 `* Uncomment one statement in the main method at a time, and get that method call to work.`
+``
+	 `* Uncomment one statement in the main method at a time,` 
+         `*and get that method call to work.`
 	 `* When one statement works, comment it out again and then uncomment the next statement.`
 	 `* `
 	 `*/`
