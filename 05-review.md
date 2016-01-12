@@ -1,6 +1,6 @@
-``
+` `
 `public class Lego {`
-``
+` `
 `/*`
 ``
 	 `* Uncomment one statement in the main method at a time,` 
