@@ -1,6 +1,5 @@
-
 `public class Lego {`
-	
+
 	`/*`
 	 `* Uncomment one statement in the main method at a time, and get that method call to work.`
 	 `* When one statement works, comment it out again and then uncomment the next statement.`
@@ -18,33 +17,60 @@
 	`/**`
 	 `* Fix the errors in the following code.`
 	 `* Where are proper naming conventions not followed?`
+
 	 `*/`
+
 	`public static void playWithNames() {`
+
 		
+
 `//		int x = "10";`
+
 `//		int y = "20";`
+
 `//		System.out.print(x+y);`
+
 `//		`
+
 `//		boolean black_flag = true;`
+
 `//		boolean white flag = false;`
+
 `//		System.out.println(black_flag=white flag);`
+
 `//		`
+
 `//		double trouble = 10.1;`
+
 `//		short circuit = 10;`
+
 `//		sum = trouble + circuit;`
+
 `//		`
+
 `//		int x = 100;`
+
 `//		long johns = x;`
+
 `//		System.out.println(johns + x);`
+
 `//		`
+
 `//		long shot = 1;`
+
 `//		short bet = (short)shot;`
+
 `//		System.out.println(shot + bet);`
+
 `//		`
+
 `//		int arrest = 100;`
+
 `//		byte code = arrest;`
+
 `//		long catch = (long)arrest;`
 `//		System.out.println(arrest + code);`
+
 		
 	`}`
 	
